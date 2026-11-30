@@ -1,8 +1,8 @@
 {
   "source": "Google Scholar + ORCID/OpenAlex",
-  "updated": "2026-11-23T13:04:43+00:00",
+  "updated": "2026-11-30T13:55:27+00:00",
   "metrics": {
-    "citations": 886,
+    "citations": 888,
     "h_index": 18,
     "i10_index": 31,
     "label": "Google Scholar"
@@ -15,15 +15,6 @@
       "year": null,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:maZDTaKrznsC",
-      "doi": ""
-    },
-    {
-      "title": "Fully Developed Free Convection Flow in a Vertical Slot with Open to Capped Ends: D’Alembert’s Approach",
-      "authors": "BK Jha, MO Oni",
-      "venue": "",
-      "year": null,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:_FxGoFyzp5QC",
       "doi": ""
     },
     {
@@ -123,14 +114,14 @@
       "year": 2026,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:2P1L_qKh6hAC",
-      "doi": ""
+      "doi": "10.1007/s44198-026-00473-y"
     },
     {
       "title": "Gradient‐Based Optimization Modeling of Total Entropy and Heat Transfer in Exothermic Blood Analog Gold Nanoparticle Suspension",
       "authors": "MT Akolade, MF Oyedotun, MO Oni, YO Tijani, AT Adeosun, T Sathiyaraj, ...",
       "venue": "Engineering Reports 8 (9), e71011, 2026",
       "year": 2026,
-      "citations": 0,
+      "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:RYcK_YlVTxYC",
       "doi": "10.1002/eng2.71011"
     },
@@ -175,7 +166,7 @@
       "authors": "MT Akolade, MF Oyedotun, MO Oni, AT Adeosun, MB Matadi",
       "venue": "Results in Engineering, 112666, 2026",
       "year": 2026,
-      "citations": 1,
+      "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:J_g5lzvAfSwC",
       "doi": "10.1016/j.rineng.2026.112666"
     },
@@ -196,6 +187,15 @@
       "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:YFjsv_pBGBYC",
       "doi": "10.1016/j.ijheatmasstransfer.2026.129066"
+    },
+    {
+      "title": "Trade-off analysis of entropy generation and heat transfer in an exothermic gold-nanocatalyst Casson–micropolar slurry flow through a porous MHD reactor channel",
+      "authors": "MT Akolade, MF Oyedotun, MO Oni, YO Tijani, AT Adeosun, T Sathiyaraj, ...",
+      "venue": "South African Journal of Chemical Engineering, 101048, 2026",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:SeFeTyx0c_EC",
+      "doi": "10.1016/j.sajce.2026.101048"
     },
     {
       "title": "Coupled Thermal and Electrokinetic Effects on Natural Convection in Electromagnetohydrodynamic Flow",
@@ -490,7 +490,7 @@
       "authors": "MO Oni, BK Jha",
       "venue": "Journal of Aircraft and Spacecraft technology 3 (1), 183-196, 2019",
       "year": 2019,
-      "citations": 24,
+      "citations": 25,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:3fE2CSJIrl8C",
       "doi": "10.3844/jastsp.2019.183.196"
     },
@@ -655,6 +655,15 @@
       "citations": 56,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:IjCSPb-OGe4C",
       "doi": "10.1016/j.jestch.2016.12.009"
+    },
+    {
+      "title": "Fully Developed Free Convection Flow in a Vertical Slot with Open to Capped Ends: D’Alembert’s Approach",
+      "authors": "BK Jha, MO Oni",
+      "venue": "Mathematical Modelling and Applications",
+      "year": 2017,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:_FxGoFyzp5QC",
+      "doi": "10.11648/j.mma.20170205.12"
     },
     {
       "title": "Laminar Convection in a Uniformly Heated Vertical Porous Channel Revisited",
