@@ -1,13 +1,31 @@
 {
   "source": "Google Scholar + ORCID/OpenAlex",
-  "updated": "2026-12-21T10:48:49+00:00",
+  "updated": "2026-12-28T11:47:16+00:00",
   "metrics": {
-    "citations": 895,
+    "citations": 900,
     "h_index": 18,
     "i10_index": 31,
     "label": "Google Scholar"
   },
   "publications": [
+    {
+      "title": "Next Chemical Engineering",
+      "authors": "MO Oni, AA Hussain, BK Jha",
+      "venue": "",
+      "year": null,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:rO6llkc54NcC",
+      "doi": ""
+    },
+    {
+      "title": "Partial Differential Equations in Applied Mathematics",
+      "authors": "MO Lawal, KB Kasali, HA Ogunseye, MO Oni, YO Tijani, YT Lawal",
+      "venue": "",
+      "year": null,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:ZHo1McVdvXMC",
+      "doi": ""
+    },
     {
       "title": "A Semi-Analytical Framework for Transient Electro-MHD Oil Transport in Subsurface Capillaries",
       "authors": "S Isa, M Oni, A Musa",
@@ -99,11 +117,11 @@
       "doi": "10.1007/s44198-026-00473-y"
     },
     {
-      "title": "Gradient‐Based Optimization Modeling of Total Entropy and Heat Transfer in Exothermic Blood Analog Gold Nanoparticle Suspension",
+      "title": "Gradient‐based optimization modeling of total entropy and heat transfer in exothermic blood analog gold nanoparticle suspension",
       "authors": "MT Akolade, MF Oyedotun, MO Oni, YO Tijani, AT Adeosun, T Sathiyaraj, ...",
       "venue": "Engineering Reports 8 (9), e71011, 2026",
       "year": 2026,
-      "citations": 1,
+      "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:RYcK_YlVTxYC",
       "doi": "10.1002/eng2.71011"
     },
@@ -144,11 +162,11 @@
       "doi": "10.1007/s10999-026-09946-w"
     },
     {
-      "title": "Spectral and Taguchi Approaches to Entropy Generation Minimization of a Particulate Casson-Micropolar Nanofluid Suspension in an Unsteady Flow Regime",
+      "title": "Spectral and Taguchi approaches to entropy generation minimization of a particulate Casson-micropolar nanofluid suspension in an unsteady flow regime",
       "authors": "MT Akolade, MF Oyedotun, MO Oni, AT Adeosun, MB Matadi",
-      "venue": "Results in Engineering, 112666, 2026",
+      "venue": "Results in Engineering 32, 112666, 2026",
       "year": 2026,
-      "citations": 3,
+      "citations": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:J_g5lzvAfSwC",
       "doi": "10.1016/j.rineng.2026.112666"
     },
@@ -181,11 +199,11 @@
     },
     {
       "title": "Two-phase electroosmotic flow in porous–clear fluid systems in a tube: a multiphysics framework for enhanced oil recovery",
-      "authors": "Michael Oluwakayode Oni, Basant Kumar Jha, Taiwo S. Yusuf, Mohammed Shehu Shagari, Usman S. Rilwan, Vampah Peter",
-      "venue": "World Journal of Engineering",
+      "authors": "MO Oni, BK Jha, TS Yusuf, MS Shagari, U Rilwan, V Peter",
+      "venue": "World Journal of Engineering, 1-26, 2026",
       "year": 2026,
       "citations": 0,
-      "url": "https://doi.org/10.1108/wje-02-2026-0101",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:3s1wT3WcHBgC",
       "doi": "10.1108/wje-02-2026-0101"
     },
     {
@@ -274,7 +292,7 @@
       "authors": "US Rilwan, MO Oni, BK Jha, HM Jibril",
       "venue": "Heat Transfer 53 (3), 989-1013, 2024",
       "year": 2024,
-      "citations": 31,
+      "citations": 32,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:-f6ydRqryjwC",
       "doi": "10.1002/htj.22974"
     },
@@ -283,7 +301,7 @@
       "authors": "MT Akolade, G Samaila, MO Oni, A Yusuf, PB Malgwi, TS Yusuf, YO Tijani",
       "venue": "International Journal of Non-Linear Mechanics 161, 104675, 2024",
       "year": 2024,
-      "citations": 17,
+      "citations": 18,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:R3hNpaxXUhUC",
       "doi": "10.1016/j.ijnonlinmec.2024.104675"
     },
@@ -328,7 +346,7 @@
       "authors": "AM Obalalu, MO Oni, U Khan, A Abbas, T Muhammad, A Zaib",
       "venue": "Arabian Journal for Science and Engineering 49 (8), 11053-11071, 2024",
       "year": 2024,
-      "citations": 58,
+      "citations": 59,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7PQsNQ4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=7PQsNQ4AAAAJ:HDshCWvjkbEC",
       "doi": "10.1007/s13369-023-08585-z"
     },
